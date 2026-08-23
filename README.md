@@ -23,6 +23,20 @@ close client requests without losing context across inboxes and spreadsheets.
 [Architecture](https://github.com/fabiorosa/caselane/blob/master/docs/ARCHITECTURE.md) ·
 [Source](https://github.com/fabiorosa/caselane)
 
+### [AfterHook](https://github.com/fabiorosa/afterhook)
+
+A webhook operations system for receiving, inspecting, delivering, and safely
+recovering webhook-driven work.
+
+- Signed JSON ingestion with safe idempotency boundaries
+- PostgreSQL-backed event and delivery history
+- Bounded retries, dead-letter handling, and manual recovery
+- Public fictional-data demo with a React operations console
+
+[Live demo](https://afterhook.onrender.com) ·
+[Architecture](https://github.com/fabiorosa/afterhook/blob/main/docs/ARCHITECTURE.md) ·
+[Source](https://github.com/fabiorosa/afterhook)
+
 ### [OGsmith](https://github.com/fabiorosa/ogsmith)
 
 An open-source studio and TypeScript rendering engine for creating Open Graph
